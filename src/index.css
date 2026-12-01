@@ -21,3 +21,21 @@ select,
 textarea {
   font: inherit;
 }
+
+.tab-header{
+  display: flex;
+}
+
+.tab-title {
+  padding: 5px;
+  border: 1px solid black;
+  gap: 3px;
+}
+
+.tab-content {
+
+}
+
+.selected {
+  background-color: green;
+}
